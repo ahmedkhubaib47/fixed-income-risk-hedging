@@ -1,0 +1,160 @@
+{
+  "curve_tenors_years": [
+    0.25,
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    30.0
+  ],
+  "curve_zero_rates": [
+    0.043,
+    0.041,
+    0.039,
+    0.04,
+    0.043,
+    0.046
+  ],
+  "instruments_per_100_face": [
+    {
+      "instrument": "FixedCouponBond",
+      "face": 100.0,
+      "maturity_years": 10.0,
+      "price": 98.22586919639195,
+      "price_pct_of_face": 98.22586919639195,
+      "macaulay_duration": 8.308937781775096,
+      "modified_duration": 7.96916820906943,
+      "dv01": 0.0782778474108099,
+      "convexity": 78.93199980533909,
+      "label": "Fixed coupon 4% 10y"
+    },
+    {
+      "instrument": "ZeroCouponBond",
+      "face": 100.0,
+      "maturity_years": 10.0,
+      "price": 65.6382382184648,
+      "price_pct_of_face": 65.6382382184648,
+      "macaulay_duration": 10.0,
+      "modified_duration": 9.587729647497422,
+      "dv01": 0.06293216825766734,
+      "convexity": 101.11818324642752,
+      "label": "Zero coupon 10y"
+    },
+    {
+      "instrument": "FloatingRateBond",
+      "face": 100.0,
+      "maturity_years": 10.0,
+      "price": 99.99999999999997,
+      "price_pct_of_face": 99.99999999999996,
+      "macaulay_duration": 8.318716553389464,
+      "modified_duration": 2.842170943040401e-12,
+      "dv01": 2.8421709430404004e-14,
+      "convexity": 8.526512829121205e-10,
+      "label": "Floater 10y (flat)"
+    },
+    {
+      "instrument": "FloatingRateBond",
+      "face": 100.0,
+      "maturity_years": 10.0,
+      "price": 104.07345387224086,
+      "price_pct_of_face": 104.07345387224086,
+      "macaulay_duration": 8.18501649878725,
+      "modified_duration": 0.1843130810781877,
+      "dv01": 0.0019182098941641357,
+      "convexity": 1.3403332542200745,
+      "label": "Floater 10y (+50bp)"
+    },
+    {
+      "instrument": "InverseFloater",
+      "face": 100.0,
+      "maturity_years": 10.0,
+      "price": 94.6776075891759,
+      "price_pct_of_face": 94.67760758917592,
+      "macaulay_duration": 8.28828079251783,
+      "modified_duration": 24.803493477717407,
+      "dv01": 0.23483354223240127,
+      "convexity": 245.67047538445877,
+      "label": "Inverse floater 10y (2x)"
+    }
+  ],
+  "portfolio": {
+    "value": 3008760.147981453,
+    "modified_duration": 6.485896204506348,
+    "dv01": 1951.4506024062866,
+    "shock_table": [
+      {
+        "shift_bp": -200.0,
+        "exact_pnl": 434906.23047650233,
+        "duration_approx_pnl": 390290.1204812573,
+        "duration_convexity_approx_pnl": 430977.3199319141
+      },
+      {
+        "shift_bp": -100.0,
+        "exact_pnl": 205788.33639081754,
+        "duration_approx_pnl": 195145.06024062866,
+        "duration_convexity_approx_pnl": 205316.8601032929
+      },
+      {
+        "shift_bp": -50.0,
+        "exact_pnl": 100173.2188387257,
+        "duration_approx_pnl": 97572.53012031433,
+        "duration_convexity_approx_pnl": 100115.48008598038
+      },
+      {
+        "shift_bp": 50.0,
+        "exact_pnl": -95085.20954161044,
+        "duration_approx_pnl": -97572.53012031433,
+        "duration_convexity_approx_pnl": -95029.5801546483
+      },
+      {
+        "shift_bp": 100.0,
+        "exact_pnl": -185409.90463498747,
+        "duration_approx_pnl": -195145.06024062866,
+        "duration_convexity_approx_pnl": -184973.2603779645
+      },
+      {
+        "shift_bp": 200.0,
+        "exact_pnl": -352968.5191164189,
+        "duration_approx_pnl": -390290.1204812573,
+        "duration_convexity_approx_pnl": -349602.92103060056
+      }
+    ]
+  },
+  "hedge": {
+    "hedge_quantity": -2.4568560235390082,
+    "portfolio_dv01": 1951.4506024062866,
+    "hedged_dv01": 1.1368683772161603e-13,
+    "scenario_pnl": [
+      {
+        "shift_bp": -200.0,
+        "unhedged_pnl": 434906.23047650233,
+        "hedged_pnl": 3069.315374730737
+      },
+      {
+        "shift_bp": -100.0,
+        "unhedged_pnl": 205788.33639081754,
+        "hedged_pnl": 648.3102225173498
+      },
+      {
+        "shift_bp": -50.0,
+        "unhedged_pnl": 100173.2188387257,
+        "hedged_pnl": 148.6764542576857
+      },
+      {
+        "shift_bp": 50.0,
+        "unhedged_pnl": -95085.20954161044,
+        "hedged_pnl": 124.5158865924459
+      },
+      {
+        "shift_bp": 100.0,
+        "unhedged_pnl": -185409.90463498747,
+        "hedged_pnl": 454.49744741932955
+      },
+      {
+        "shift_bp": 200.0,
+        "unhedged_pnl": -352968.5191164189,
+        "hedged_pnl": 1503.581731969607
+      }
+    ]
+  }
+}

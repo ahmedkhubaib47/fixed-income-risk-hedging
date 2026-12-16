@@ -1,0 +1,16 @@
+# Treasury constant-maturity par yields (percent)
+# source: FRED (Federal Reserve Bank of St. Louis), Market Yield on U.S. Treasury Securities at Constant Maturity, via https://fred.stlouisfed.org/graph/fredgraph.csv
+# observation_date: 2026-12-14
+# retrieval_date: 2026-12-16
+# series: DGS3MO=0.25y, DGS6MO=0.5y, DGS1=1y, DGS2=2y, DGS3=3y, DGS5=5y, DGS7=7y, DGS10=10y, DGS20=20y, DGS30=30y
+tenor_years,series_id,par_yield_pct
+0.25,DGS3MO,4.39
+0.5,DGS6MO,4.58
+1.0,DGS1,4.69
+2.0,DGS2,4.72
+3.0,DGS3,4.7
+5.0,DGS5,4.7
+7.0,DGS7,4.76
+10.0,DGS10,4.86
+20.0,DGS20,5.28
+30.0,DGS30,5.24

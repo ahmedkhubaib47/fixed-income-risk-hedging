@@ -92,6 +92,7 @@ def plot_price_yield(path: str) -> None:
     ax.legend(frameon=False)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
+    fig.savefig(path.replace(".png", ".svg"), dpi=150)
     plt.close(fig)
 
 
@@ -143,6 +144,7 @@ def main() -> None:
     ax.legend(frameon=False)
     fig.tight_layout()
     fig.savefig(os.path.join(RESULTS_DIR, "hedged_vs_unhedged_pnl.png"), dpi=150)
+    fig.savefig(os.path.join(RESULTS_DIR, "hedged_vs_unhedged_pnl.svg"), dpi=150)
     plt.close(fig)
 
     print("Instrument table (per 100 face):")

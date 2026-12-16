@@ -1,0 +1,995 @@
+{
+  "data_provenance": {
+    "source": "FRED (Federal Reserve Bank of St. Louis), Market Yield on U.S. Treasury Securities at Constant Maturity, via https://fred.stlouisfed.org/graph/fredgraph.csv",
+    "series": {
+      "DGS3MO": 0.25,
+      "DGS6MO": 0.5,
+      "DGS1": 1.0,
+      "DGS2": 2.0,
+      "DGS3": 3.0,
+      "DGS5": 5.0,
+      "DGS7": 7.0,
+      "DGS10": 10.0,
+      "DGS20": 20.0,
+      "DGS30": 30.0
+    },
+    "observation_date": "2026-12-14",
+    "retrieval_date": "2026-12-16",
+    "is_fallback": false,
+    "yields_pct_by_tenor_years": {
+      "0.25": 4.39,
+      "0.5": 4.58,
+      "1.0": 4.69,
+      "2.0": 4.72,
+      "3.0": 4.7,
+      "5.0": 4.7,
+      "7.0": 4.76,
+      "10.0": 4.86,
+      "20.0": 5.28,
+      "30.0": 5.24
+    }
+  },
+  "curve_label": "FRED Treasury par yields, 2026-12-14",
+  "bootstrap": [
+    {
+      "tenor_years": 0.25,
+      "par_yield": 0.043899999999999995,
+      "zero_rate": 0.044628006040790556,
+      "discount_factor": 0.9891441430302431,
+      "par_bond_repricing_error": -1.4210854715202004e-14
+    },
+    {
+      "tenor_years": 0.5,
+      "par_yield": 0.0458,
+      "zero_rate": 0.04632441000000016,
+      "discount_factor": 0.9776126698602013,
+      "par_bond_repricing_error": -1.4210854715202004e-14
+    },
+    {
+      "tenor_years": 1.0,
+      "par_yield": 0.046900000000000004,
+      "zero_rate": 0.0474631097103416,
+      "discount_factor": 0.9546875596187185,
+      "par_bond_repricing_error": -8.526512829121202e-14
+    },
+    {
+      "tenor_years": 2.0,
+      "par_yield": 0.0472,
+      "zero_rate": 0.04777184461514666,
+      "discount_factor": 0.9108912953682778,
+      "par_bond_repricing_error": -2.842170943040401e-14
+    },
+    {
+      "tenor_years": 3.0,
+      "par_yield": 0.047,
+      "zero_rate": 0.04755181226644268,
+      "discount_factor": 0.8699082756967221,
+      "par_bond_repricing_error": 1.4210854715202004e-14
+    },
+    {
+      "tenor_years": 5.0,
+      "par_yield": 0.047,
+      "zero_rate": 0.04755198838239804,
+      "discount_factor": 0.7927241195773025,
+      "par_bond_repricing_error": 7.105427357601002e-14
+    },
+    {
+      "tenor_years": 7.0,
+      "par_yield": 0.047599999999999996,
+      "zero_rate": 0.04824882227471978,
+      "discount_factor": 0.719033819962603,
+      "par_bond_repricing_error": 0.0
+    },
+    {
+      "tenor_years": 10.0,
+      "par_yield": 0.048600000000000004,
+      "zero_rate": 0.04945726448043695,
+      "discount_factor": 0.617095555669712,
+      "par_bond_repricing_error": -8.526512829121202e-13
+    },
+    {
+      "tenor_years": 20.0,
+      "par_yield": 0.0528,
+      "zero_rate": 0.05543463053800367,
+      "discount_factor": 0.3399172466184118,
+      "par_bond_repricing_error": 7.105427357601002e-14
+    },
+    {
+      "tenor_years": 30.0,
+      "par_yield": 0.0524,
+      "zero_rate": 0.05396141108023132,
+      "discount_factor": 0.20666107899077507,
+      "par_bond_repricing_error": 4.263256414560601e-14
+    }
+  ],
+  "instruments_real_vs_stylised": [
+    {
+      "label": "Fixed coupon 4% 10y",
+      "real_curve": {
+        "instrument": "FixedCouponBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 93.22432464765262,
+        "price_pct_of_face": 93.22432464765262,
+        "macaulay_duration": 8.259699660461582,
+        "modified_duration": 7.872174288007257,
+        "dv01": 0.07338781315080922,
+        "convexity": 77.36553010392292,
+        "label": "Fixed coupon 4% 10y",
+        "effective_duration_25bp": 7.873064919872744,
+        "effective_convexity_25bp": 77.37008131345296
+      },
+      "stylised_curve": {
+        "instrument": "FixedCouponBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 98.22586919639195,
+        "price_pct_of_face": 98.22586919639195,
+        "macaulay_duration": 8.308937781775096,
+        "modified_duration": 7.96916820906943,
+        "dv01": 0.0782778474108099,
+        "convexity": 78.93199980533909,
+        "label": "Fixed coupon 4% 10y",
+        "effective_duration_25bp": 7.970083119443688,
+        "effective_convexity_25bp": 78.93670566325441
+      },
+      "price_difference": -5.001544548739332,
+      "modified_duration_difference": -0.09699392106217264
+    },
+    {
+      "label": "Zero coupon 10y",
+      "real_curve": {
+        "instrument": "ZeroCouponBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 61.7095555669712,
+        "price_pct_of_face": 61.7095555669712,
+        "macaulay_duration": 10.0,
+        "modified_duration": 9.528736744205409,
+        "dv01": 0.05880141095995839,
+        "convexity": 99.87764534286846,
+        "label": "Zero coupon 10y",
+        "effective_duration_25bp": 9.529924522705372,
+        "effective_convexity_25bp": 99.88383485152062
+      },
+      "stylised_curve": {
+        "instrument": "ZeroCouponBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 65.6382382184648,
+        "price_pct_of_face": 65.6382382184648,
+        "macaulay_duration": 10.0,
+        "modified_duration": 9.587729647497422,
+        "dv01": 0.06293216825766734,
+        "convexity": 101.11818324642752,
+        "label": "Zero coupon 10y",
+        "effective_duration_25bp": 9.588939624420771,
+        "effective_convexity_25bp": 101.12452747053028
+      },
+      "price_difference": -3.9286826514936095,
+      "modified_duration_difference": -0.058992903292013565
+    },
+    {
+      "label": "Floater 10y (flat)",
+      "real_curve": {
+        "instrument": "FloatingRateBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 100.0,
+        "price_pct_of_face": 100.0,
+        "macaulay_duration": 8.0701444923355,
+        "modified_duration": 1.4210854715202004e-12,
+        "dv01": 1.4210854715202004e-14,
+        "convexity": 2.842170943040401e-10,
+        "label": "Floater 10y (flat)",
+        "effective_duration_25bp": -0.0,
+        "effective_convexity_25bp": 0.0
+      },
+      "stylised_curve": {
+        "instrument": "FloatingRateBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 99.99999999999997,
+        "price_pct_of_face": 99.99999999999996,
+        "macaulay_duration": 8.318716553389464,
+        "modified_duration": 2.842170943040401e-12,
+        "dv01": 2.8421709430404004e-14,
+        "convexity": 8.526512829121205e-10,
+        "label": "Floater 10y (flat)",
+        "effective_duration_25bp": -0.0,
+        "effective_convexity_25bp": 0.0
+      },
+      "price_difference": 2.842170943040401e-14,
+      "modified_duration_difference": -1.4210854715202008e-12
+    },
+    {
+      "label": "Floater 10y (+50bp)",
+      "real_curve": {
+        "instrument": "FloatingRateBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 103.93934613508517,
+        "price_pct_of_face": 103.93934613508517,
+        "macaulay_duration": 7.948175073480137,
+        "modified_duration": 0.17541964055652395,
+        "dv01": 0.0018233002738696769,
+        "convexity": 1.2614859398354745,
+        "label": "Floater 10y (+50bp)",
+        "effective_duration_25bp": 0.17543134361953058,
+        "effective_convexity_25bp": 1.2615368485944638
+      },
+      "stylised_curve": {
+        "instrument": "FloatingRateBond",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 104.07345387224086,
+        "price_pct_of_face": 104.07345387224086,
+        "macaulay_duration": 8.18501649878725,
+        "modified_duration": 0.1843130810781877,
+        "dv01": 0.0019182098941641357,
+        "convexity": 1.3403332542200745,
+        "label": "Floater 10y (+50bp)",
+        "effective_duration_25bp": 0.18432562884026701,
+        "effective_convexity_25bp": 1.3403882786040082
+      },
+      "price_difference": -0.1341077371556878,
+      "modified_duration_difference": -0.008893440521663742
+    },
+    {
+      "label": "Inverse floater 10y (2x)",
+      "real_curve": {
+        "instrument": "InverseFloater",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 79.67297394295787,
+        "price_pct_of_face": 79.67297394295787,
+        "macaulay_duration": 8.73553270332451,
+        "modified_duration": 27.633390415429087,
+        "dv01": 0.22016343945240635,
+        "convexity": 271.57324264400916,
+        "label": "Inverse floater 10y (2x)",
+        "effective_duration_25bp": 27.636516766190248,
+        "effective_convexity_25bp": 271.5892185803098
+      },
+      "stylised_curve": {
+        "instrument": "InverseFloater",
+        "face": 100.0,
+        "maturity_years": 10.0,
+        "price": 94.6776075891759,
+        "price_pct_of_face": 94.67760758917592,
+        "macaulay_duration": 8.28828079251783,
+        "modified_duration": 24.803493477717407,
+        "dv01": 0.23483354223240127,
+        "convexity": 245.67047538445877,
+        "label": "Inverse floater 10y (2x)",
+        "effective_duration_25bp": 24.80634107396975,
+        "effective_convexity_25bp": 245.68512204867574
+      },
+      "price_difference": -15.00463364621804,
+      "modified_duration_difference": 2.8298969377116805
+    }
+  ],
+  "portfolio": {
+    "value": 2860428.91984094,
+    "modified_duration": 6.275513578655545,
+    "dv01": 1795.0660527240834
+  },
+  "key_rate_profiles": {
+    "portfolio": [
+      {
+        "node_years": 0.5,
+        "key_rate_duration": 0.03188101855910604,
+        "key_rate_dv01": 9.119338748045266
+      },
+      {
+        "node_years": 2.0,
+        "key_rate_duration": 0.7595405489230147,
+        "key_rate_dv01": 217.26117519312535
+      },
+      {
+        "node_years": 5.0,
+        "key_rate_duration": 1.732440513209595,
+        "key_rate_dv01": 495.55229458888056
+      },
+      {
+        "node_years": 10.0,
+        "key_rate_duration": 2.4541782225546567,
+        "key_rate_dv01": 702.0002362239175
+      },
+      {
+        "node_years": 20.0,
+        "key_rate_duration": 1.2974722882244283,
+        "key_rate_dv01": 371.1327255929354
+      },
+      {
+        "node_years": 30.0,
+        "key_rate_duration": -0.0,
+        "key_rate_dv01": -0.0
+      }
+    ],
+    "inverse_floater_10y": [
+      {
+        "node_years": 0.5,
+        "key_rate_duration": 0.11445962534916683,
+        "key_rate_dv01": 0.0009119338747964889
+      },
+      {
+        "node_years": 2.0,
+        "key_rate_duration": 0.7095020432700091,
+        "key_rate_dv01": 0.0056528137805926795
+      },
+      {
+        "node_years": 5.0,
+        "key_rate_duration": 2.4479870450191283,
+        "key_rate_dv01": 0.019503840805050743
+      },
+      {
+        "node_years": 10.0,
+        "key_rate_duration": 24.361441440167958,
+        "key_rate_dv01": 0.19409484890753959
+      },
+      {
+        "node_years": 20.0,
+        "key_rate_duration": -0.0,
+        "key_rate_dv01": -0.0
+      },
+      {
+        "node_years": 30.0,
+        "key_rate_duration": -0.0,
+        "key_rate_dv01": -0.0
+      }
+    ],
+    "fixed_coupon_10y": [
+      {
+        "node_years": 0.5,
+        "key_rate_duration": 0.032607150485323345,
+        "key_rate_dv01": 0.0003039779582678647
+      },
+      {
+        "node_years": 2.0,
+        "key_rate_duration": 0.2021222752019837,
+        "key_rate_dv01": 0.0018842712601951916
+      },
+      {
+        "node_years": 5.0,
+        "key_rate_duration": 0.6973802484417807,
+        "key_rate_dv01": 0.006501280268359721
+      },
+      {
+        "node_years": 10.0,
+        "key_rate_duration": 6.940064539347051,
+        "key_rate_dv01": 0.06469828296917512
+      },
+      {
+        "node_years": 20.0,
+        "key_rate_duration": -0.0,
+        "key_rate_dv01": -0.0
+      },
+      {
+        "node_years": 30.0,
+        "key_rate_duration": -0.0,
+        "key_rate_dv01": -0.0
+      }
+    ]
+  },
+  "key_rate_checks": {
+    "portfolio_sum_key_rate_duration": 6.2755125914708,
+    "portfolio_modified_duration": 6.275513578655545,
+    "inverse_sum_key_rate_duration": 27.633390153806264,
+    "inverse_modified_duration": 27.633390415429087
+  },
+  "immunization": {
+    "liability": "10,000,000 single payment at 8 years",
+    "asset_bonds": "3y and 15y fixed coupon, face 1,000,000 per unit",
+    "diagnostics": {
+      "quantities": [
+        2.302288901172829,
+        4.576456186669365
+      ],
+      "asset_value": 6838330.5378124695,
+      "liability_value": 6838330.537812469,
+      "value_mismatch": 9.313225746154785e-10,
+      "asset_dv01": 5216.856567882932,
+      "liability_dv01": 5216.856567882932,
+      "dv01_mismatch": 0.0,
+      "asset_modified_duration": 7.628845284731972,
+      "liability_modified_duration": 7.628845284731974,
+      "asset_convexity": 93.5596784870124,
+      "liability_convexity": 65.4747183494379,
+      "convexity_cushion": 28.084960137574512
+    },
+    "surplus": {
+      "base_surplus": 9.313225746154785e-10,
+      "parallel_shifts": [
+        {
+          "shift_bp": -200.0,
+          "surplus": 46104.92661790736,
+          "surplus_change": 46104.92661790643
+        },
+        {
+          "shift_bp": -100.0,
+          "surplus": 10512.636132672429,
+          "surplus_change": 10512.636132671498
+        },
+        {
+          "shift_bp": -50.0,
+          "surplus": 2511.3007577639073,
+          "surplus_change": 2511.300757762976
+        },
+        {
+          "shift_bp": -25.0,
+          "surplus": 613.7833207510412,
+          "surplus_change": 613.7833207501099
+        },
+        {
+          "shift_bp": 25.0,
+          "surplus": 586.854973077774,
+          "surplus_change": 586.8549730768427
+        },
+        {
+          "shift_bp": 50.0,
+          "surplus": 2295.5293697966263,
+          "surplus_change": 2295.529369795695
+        },
+        {
+          "shift_bp": 100.0,
+          "surplus": 8783.201801151037,
+          "surplus_change": 8783.201801150106
+        },
+        {
+          "shift_bp": 200.0,
+          "surplus": 32180.236940998584,
+          "surplus_change": 32180.236940997653
+        }
+      ],
+      "twist_scenarios": [
+        {
+          "scenario": "parallel_up_100",
+          "surplus": 8783.201801151037,
+          "surplus_change": 8783.201801150106
+        },
+        {
+          "scenario": "parallel_down_100",
+          "surplus": 10512.636132672429,
+          "surplus_change": 10512.636132671498
+        },
+        {
+          "scenario": "bear_steepener",
+          "surplus": -38156.11808392685,
+          "surplus_change": -38156.11808392778
+        },
+        {
+          "scenario": "bull_steepener",
+          "surplus": -31597.27461129427,
+          "surplus_change": -31597.2746112952
+        },
+        {
+          "scenario": "bear_flattener",
+          "surplus": 30247.135334028862,
+          "surplus_change": 30247.13533402793
+        },
+        {
+          "scenario": "bull_flattener",
+          "surplus": 47946.39531119447,
+          "surplus_change": 47946.39531119354
+        },
+        {
+          "scenario": "butterfly_belly_up",
+          "surplus": 134753.01143066026,
+          "surplus_change": 134753.01143065933
+        },
+        {
+          "scenario": "butterfly_belly_down",
+          "surplus": -137554.915794841,
+          "surplus_change": -137554.91579484195
+        }
+      ]
+    }
+  },
+  "callable_bond": {
+    "face": 100.0,
+    "coupon_rate": 0.055,
+    "maturity_years": 10.0,
+    "first_call_years": 5.0,
+    "call_price": 100.0,
+    "sigma": 0.12,
+    "straight_price": 105.04236305290813,
+    "callable_price": 102.09881278869072,
+    "option_value": 2.943550264217407,
+    "option_value_pct_of_face": 2.943550264217407,
+    "straight_effective_duration": 7.5080547941146305,
+    "callable_effective_duration": 5.703341067805688,
+    "straight_effective_convexity": 72.41024766429133,
+    "callable_effective_convexity": -122.63102138219695,
+    "tree_max_calibration_error": 3.3306690738754696e-16,
+    "vol_sensitivity": [
+      {
+        "sigma": 0.08,
+        "face": 100.0,
+        "coupon_rate": 0.055,
+        "maturity_years": 10.0,
+        "first_call_years": 5.0,
+        "call_price": 100.0,
+        "straight_price": 105.04236305290816,
+        "callable_price": 102.74305987559735,
+        "option_value": 2.2993031773108044,
+        "option_value_pct_of_face": 2.2993031773108044,
+        "straight_effective_duration": 7.5080547941145745,
+        "callable_effective_duration": 5.459151645101269,
+        "straight_effective_convexity": 72.41024766424802,
+        "callable_effective_convexity": -80.65882389939178
+      },
+      {
+        "sigma": 0.12,
+        "face": 100.0,
+        "coupon_rate": 0.055,
+        "maturity_years": 10.0,
+        "first_call_years": 5.0,
+        "call_price": 100.0,
+        "straight_price": 105.04236305290813,
+        "callable_price": 102.09881278869072,
+        "option_value": 2.943550264217407,
+        "option_value_pct_of_face": 2.943550264217407,
+        "straight_effective_duration": 7.5080547941146305,
+        "callable_effective_duration": 5.703341067805688,
+        "straight_effective_convexity": 72.41024766429133,
+        "callable_effective_convexity": -122.63102138219695
+      },
+      {
+        "sigma": 0.16,
+        "face": 100.0,
+        "coupon_rate": 0.055,
+        "maturity_years": 10.0,
+        "first_call_years": 5.0,
+        "call_price": 100.0,
+        "straight_price": 105.04236305290816,
+        "callable_price": 101.42242998997229,
+        "option_value": 3.6199330629358712,
+        "option_value_pct_of_face": 3.6199330629358712,
+        "straight_effective_duration": 7.5080547941145745,
+        "callable_effective_duration": 5.877469543218067,
+        "straight_effective_convexity": 72.41024766420473,
+        "callable_effective_convexity": -67.34800427861202
+      }
+    ],
+    "duration_by_shift": [
+      {
+        "shift_bp": -150.0,
+        "callable_price": 110.27663581191099,
+        "straight_price": 117.77573755850665,
+        "callable_effective_duration": 4.6544811306430285
+      },
+      {
+        "shift_bp": -100.0,
+        "callable_price": 107.65793233205721,
+        "straight_price": 113.32273445478862,
+        "callable_effective_duration": 4.913679769748841
+      },
+      {
+        "shift_bp": -50.0,
+        "callable_price": 104.92483614142682,
+        "straight_price": 109.08208109516346,
+        "callable_effective_duration": 5.360608695371345
+      },
+      {
+        "shift_bp": 0.0,
+        "callable_price": 102.09881278869072,
+        "straight_price": 105.04236305290813,
+        "callable_effective_duration": 5.703341067805688
+      },
+      {
+        "shift_bp": 50.0,
+        "callable_price": 99.11824934500123,
+        "straight_price": 101.19283790438506,
+        "callable_effective_duration": 6.034243270205501
+      },
+      {
+        "shift_bp": 100.0,
+        "callable_price": 96.11305054550455,
+        "straight_price": 97.52339247998283,
+        "callable_effective_duration": 6.320942491098182
+      }
+    ]
+  },
+  "twist_scenarios": {
+    "node_tenors_years": [
+      0.25,
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      30.0
+    ],
+    "shifts_bp": {
+      "parallel_up_100": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "parallel_down_100": [
+        -100,
+        -100,
+        -100,
+        -100,
+        -100,
+        -100
+      ],
+      "bear_steepener": [
+        0,
+        10,
+        25,
+        50,
+        100,
+        125
+      ],
+      "bull_steepener": [
+        -125,
+        -100,
+        -75,
+        -50,
+        -25,
+        0
+      ],
+      "bear_flattener": [
+        125,
+        100,
+        75,
+        50,
+        25,
+        0
+      ],
+      "bull_flattener": [
+        0,
+        -25,
+        -50,
+        -75,
+        -100,
+        -125
+      ],
+      "butterfly_belly_up": [
+        -25,
+        -25,
+        0,
+        75,
+        0,
+        -25
+      ],
+      "butterfly_belly_down": [
+        25,
+        25,
+        0,
+        -75,
+        0,
+        25
+      ]
+    },
+    "instrument_pnl": [
+      {
+        "scenario": "parallel_up_100",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 86.23324656171945,
+        "pnl": -6.991078085933168,
+        "pnl_pct": -7.499199497938334
+      },
+      {
+        "scenario": "parallel_up_100",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 103.76338197275447,
+        "pnl": -0.17596416233070045,
+        "pnl_pct": -0.16929504453684743
+      },
+      {
+        "scenario": "parallel_up_100",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 59.17537041962779,
+        "pnl": -20.497603523330078,
+        "pnl_pct": -25.727172601847904
+      },
+      {
+        "scenario": "parallel_down_100",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 100.93743820703905,
+        "pnl": 7.713113559386429,
+        "pnl_pct": 8.273713527599842
+      },
+      {
+        "scenario": "parallel_down_100",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 104.1284320825832,
+        "pnl": 0.18908594749802887,
+        "pnl_pct": 0.18191950837585855
+      },
+      {
+        "scenario": "parallel_down_100",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 102.81231462111715,
+        "pnl": 23.139340678159286,
+        "pnl_pct": 29.042898153552013
+      },
+      {
+        "scenario": "bear_steepener",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 86.7082953720465,
+        "pnl": -6.516029275606115,
+        "pnl_pct": -6.989623470305492
+      },
+      {
+        "scenario": "bear_steepener",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 103.82276307404535,
+        "pnl": -0.11658306103981886,
+        "pnl_pct": -0.112164512645963
+      },
+      {
+        "scenario": "bear_steepener",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 63.44732839047672,
+        "pnl": -16.225645552481147,
+        "pnl_pct": -20.365306765250097
+      },
+      {
+        "scenario": "bull_steepener",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 95.37119898991345,
+        "pnl": 2.14687434226083,
+        "pnl_pct": 2.3029121963340367
+      },
+      {
+        "scenario": "bull_steepener",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 104.02152038389772,
+        "pnl": 0.08217424881254942,
+        "pnl_pct": 0.07905980927160283
+      },
+      {
+        "scenario": "bull_steepener",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 86.11359696974034,
+        "pnl": 6.440623026782475,
+        "pnl_pct": 8.08382404727814
+      },
+      {
+        "scenario": "bear_flattener",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 91.13378298425388,
+        "pnl": -2.0905416633987386,
+        "pnl_pct": -2.2424851789488165
+      },
+      {
+        "scenario": "bear_flattener",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 103.8593980124921,
+        "pnl": -0.07994812259308048,
+        "pnl_pct": -0.07691805419785458
+      },
+      {
+        "scenario": "bear_flattener",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 73.40134895276167,
+        "pnl": -6.271624990196202,
+        "pnl_pct": -7.8717094138928365
+      },
+      {
+        "scenario": "bull_flattener",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 100.64040093052887,
+        "pnl": 7.416076282876247,
+        "pnl_pct": 7.955087163040106
+      },
+      {
+        "scenario": "bull_flattener",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 104.09130242301944,
+        "pnl": 0.15195628793426863,
+        "pnl_pct": 0.1461970789548532
+      },
+      {
+        "scenario": "bull_flattener",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 101.92120279158658,
+        "pnl": 22.248228848628713,
+        "pnl_pct": 27.92443628947177
+      },
+      {
+        "scenario": "butterfly_belly_up",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 92.75463745297786,
+        "pnl": -0.46968719467476205,
+        "pnl_pct": -0.5038247221956021
+      },
+      {
+        "scenario": "butterfly_belly_up",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 103.88063523575084,
+        "pnl": -0.05871089933432927,
+        "pnl_pct": -0.05648573087810791
+      },
+      {
+        "scenario": "butterfly_belly_up",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 78.93122403454502,
+        "pnl": -0.7417499084128423,
+        "pnl_pct": -0.9309931231434898
+      },
+      {
+        "scenario": "butterfly_belly_down",
+        "label": "Fixed coupon 4% 10y",
+        "base_price": 93.22432464765262,
+        "scenario_price": 93.70957531578294,
+        "pnl": 0.4852506681303197,
+        "pnl_pct": 0.5205193708448477
+      },
+      {
+        "scenario": "butterfly_belly_down",
+        "label": "Floater 10y (+50bp)",
+        "base_price": 103.93934613508517,
+        "scenario_price": 104.00000246860148,
+        "pnl": 0.06065633351630595,
+        "pnl_pct": 0.0583574322638837
+      },
+      {
+        "scenario": "butterfly_belly_down",
+        "label": "Inverse floater 10y (2x)",
+        "base_price": 79.67297394295787,
+        "scenario_price": 82.09507583211177,
+        "pnl": 2.4221018891539075,
+        "pnl_pct": 3.040054574701855
+      }
+    ]
+  },
+  "hedge_comparison": {
+    "dv01_hedge_quantity": -2.345759032368532,
+    "key_rate_hedge_quantities": [
+      -0.9056720058933573,
+      -0.9507764882633941,
+      -0.9009396678637767,
+      -0.4487710416358739
+    ],
+    "key_rate_nodes_years": [
+      0.5,
+      2.0,
+      5.0,
+      10.0,
+      20.0,
+      30.0
+    ],
+    "residual_key_rate_profile_dv01_hedge": [
+      {
+        "node_years": 0.5,
+        "key_rate_duration": 0.008853663439844473,
+        "key_rate_dv01": 0.4556713966303505
+      },
+      {
+        "node_years": 2.0,
+        "key_rate_duration": 3.1779129941082522,
+        "key_rate_dv01": 163.5576123074861
+      },
+      {
+        "node_years": 5.0,
+        "key_rate_duration": 6.028320165347616,
+        "key_rate_dv01": 310.2594861147226
+      },
+      {
+        "node_years": 10.0,
+        "key_rate_duration": -16.426174885380597,
+        "key_rate_dv01": -845.4057579861255
+      },
+      {
+        "node_years": 20.0,
+        "key_rate_duration": 7.211082960682435,
+        "key_rate_dv01": 371.1327255928772
+      },
+      {
+        "node_years": 30.0,
+        "key_rate_duration": -0.0,
+        "key_rate_dv01": -0.0
+      }
+    ],
+    "residual_key_rate_profile_key_rate_hedge": [
+      {
+        "node_years": 0.5,
+        "key_rate_duration": 0.07674615607131947,
+        "key_rate_dv01": -2.65334703202825
+      },
+      {
+        "node_years": 2.0,
+        "key_rate_duration": -0.019764339203692097,
+        "key_rate_dv01": 0.6833130602317395
+      },
+      {
+        "node_years": 5.0,
+        "key_rate_duration": -0.018618445527674204,
+        "key_rate_dv01": 0.6436960456485394
+      },
+      {
+        "node_years": 10.0,
+        "key_rate_duration": -0.018263887328787903,
+        "key_rate_dv01": 0.6314378949755337
+      },
+      {
+        "node_years": 20.0,
+        "key_rate_duration": -0.018105187559688915,
+        "key_rate_dv01": 0.6259511633543297
+      },
+      {
+        "node_years": 30.0,
+        "key_rate_duration": 0.0,
+        "key_rate_dv01": -0.0
+      }
+    ],
+    "scenario_pnl": [
+      {
+        "scenario": "parallel_up_100",
+        "unhedged_pnl": -170776.40089072287,
+        "dv01_hedged_pnl": 317.08056835108437,
+        "key_rate_hedged_pnl": 47.75384947512066
+      },
+      {
+        "scenario": "parallel_down_100",
+        "unhedged_pnl": 189034.686184078,
+        "dv01_hedged_pnl": 474.56699704553466,
+        "key_rate_hedged_pnl": -23.092209000256844
+      },
+      {
+        "scenario": "bear_steepener",
+        "unhedged_pnl": -134514.88536800584,
+        "dv01_hedged_pnl": 23039.243133734562,
+        "key_rate_hedged_pnl": -631.3003133265302
+      },
+      {
+        "scenario": "bull_steepener",
+        "unhedged_pnl": 65206.91816182574,
+        "dv01_hedged_pnl": 11530.930398901692,
+        "key_rate_hedged_pnl": -136.6630679849768
+      },
+      {
+        "scenario": "bear_flattener",
+        "unhedged_pnl": -63410.40512229968,
+        "dv01_hedged_pnl": -11145.663899766398,
+        "key_rate_hedged_pnl": 250.947893753706
+      },
+      {
+        "scenario": "bull_flattener",
+        "unhedged_pnl": 169279.91296415264,
+        "dv01_hedged_pnl": -10814.355049844482,
+        "key_rate_hedged_pnl": -284.2978701046668
+      },
+      {
+        "scenario": "butterfly_belly_up",
+        "unhedged_pnl": -31652.79665779136,
+        "dv01_hedged_pnl": -18266.254959343118,
+        "key_rate_hedged_pnl": -343.4002942664083
+      },
+      {
+        "scenario": "butterfly_belly_down",
+        "unhedged_pnl": 32801.679728511255,
+        "dv01_hedged_pnl": 18971.563905097195,
+        "key_rate_hedged_pnl": -92.83236446772935
+      }
+    ]
+  }
+}

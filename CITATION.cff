@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Fixed-Income Risk and Hedging"
+abstract: "Fixed-income risk measurement by full repricing on a stated real Treasury curve: fixed, floating-rate, leveraged inverse-floater and callable bonds; duration, convexity and key-rate exposures; zero-curve bootstrapping; liability immunization; and DV01 versus key-rate hedging under twist scenarios."
+type: software
+version: 0.1.0
+date-released: 2026-12-17
+repository-code: "https://github.com/ahmedkhubaib47/fixed-income-risk-hedging"
+url: "https://github.com/ahmedkhubaib47/fixed-income-risk-hedging"
+authors:
+  - family-names: "Khubaib"
+    given-names: "Ahmed"
+    affiliation: "Georgia State University"
+keywords:
+  - fixed income
+  - duration
+  - convexity
+  - key-rate duration
+  - immunization
+  - callable bond
+  - Black-Derman-Toy
+  - hedging

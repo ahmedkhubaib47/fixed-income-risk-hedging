@@ -1,8 +1,24 @@
 # Fixed-Income Risk and Hedging
 
-**Ahmed Khubaib** — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS.
+Ahmed Khubaib — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS
+
+## Abstract
 
 Fixed-income risk modeling covering bond valuation, duration-based sensitivity measures and interest rate hedging, including instruments whose risk profile is not obvious from maturity alone. The library values fixed-coupon, zero-coupon, floating-rate and leveraged inverse-floater bonds; measures modified/effective duration, convexity and key-rate exposures by full repricing; bootstraps a zero curve from real Treasury par yields; immunizes a liability; prices a callable bond on a calibrated binomial tree; and compares DV01 versus key-rate hedges under curve twists.
+
+## Research question and contribution
+
+Where does a single duration number misstate interest rate risk —
+across instrument types (floater, leveraged inverse floater, callable)
+and across curve shapes (parallel shifts versus twists) — and how much
+of that gap do key-rate exposures and key-rate hedges close? The
+contribution is a full-repricing measurement framework, calibrated to
+a stated real Treasury curve, that quantifies each gap on the same
+curve: effective duration and convexity by repricing, key-rate DV01
+profiles that sum back to modified duration, Redington immunization
+with its convexity cushion tested under twists, callable pricing on a
+curve-calibrated binomial tree, and a DV01-versus-key-rate hedge
+comparison under stated twist scenarios.
 
 ## Problem
 
@@ -51,7 +67,21 @@ Real-curve results use Treasury constant-maturity par yields from FRED (Federal 
 
 The zero curve is bootstrapped node by node: each par yield defines a semiannual-coupon par bond that must reprice to exactly 100 on the zero curve (maturities under six months are treated as single-cash-flow instruments). Zero rates between nodes are linearly interpolated; the same interpolation is used inside the bootstrap, so it is internally consistent. Bootstrapped zero rates (%): 3M 4.463, 6M 4.632, 1Y 4.746, 2Y 4.777, 3Y 4.755, 5Y 4.755, 7Y 4.825, 10Y 4.946, 20Y 5.543, 30Y 5.396. Every input par bond reprices to par with error below 1e-12. ![Treasury par and bootstrapped zero curve](results/treasury_par_and_zero_curve.png)
 
+**Access and reuse.** The snapshot is Board of Governors H.15
+constant-maturity yields retrieved through FRED's public
+`fredgraph.csv` endpoint (no account or API key required); see
+[`data/README.md`](data/README.md) for series, dates, and the refresh
+command. Cite the Board of Governors as the source and FRED (Federal
+Reserve Bank of St. Louis) as the access route, and check the FRED
+terms of use before redistributing the snapshot. The stylized curve,
+twist scenarios, liability, and volatility assumption are illustrative
+inputs defined in the code, not market data.
+
 Results below are labeled **real curve** (this FRED snapshot) or **stylized curve** (the illustrative 3M 4.3% → 30Y 4.6% curve in `scripts/hedging_scenario.py`). Scenario shifts, the callable bond's volatility and the liability are stated assumptions, not market data.
+
+## Methods
+
+All risk measures are computed by full repricing under bumped or shifted curves (details under Methodology notes below); the callable bond is priced by backward induction on a binomial tree calibrated to the bootstrapped zero curve, and hedges are sized once on the base curve and repriced exactly under each scenario.
 
 ## Results
 
@@ -173,7 +203,7 @@ tests/             54 unit tests
 - The callable tree is Black-Derman-Toy in form: `r(i,j) = a_i · exp(σ√dt·(2j−i))`, risk-neutral probabilities 1/2, levels `a_i` calibrated sequentially to the zero curve. Effective duration/convexity reprice on trees recalibrated to shifted curves.
 - Twist scenarios are stated node-shift assumptions (roughly a large one-month move), not forecasts or historical episodes.
 
-## How to run
+## Reproducibility
 
 ```bash
 pip install -r requirements.txt
@@ -182,6 +212,12 @@ python scripts/extended_analysis.py    # real-curve analysis -> results/extended
 python -m unittest discover -s tests -v
 python scripts/fetch_fred_curve.py     # optional: refresh the FRED snapshot in data/
 ```
+
+Environment: Python 3.10 or later with `requirements.txt` (NumPy,
+SciPy, Matplotlib). Every computation is deterministic — there are no
+random draws and no seeds to set; given the committed FRED snapshot
+(observation date 2026-12-14, retrieved 2026-12-16), the scripts
+reproduce the reported numbers exactly, offline.
 
 The extended analysis reads the cached FRED snapshot, so it reproduces the numbers above offline; refreshing the snapshot changes the curve date and therefore the real-curve numbers. All 54 unit tests pass, including analytic checks (par bond pricing, zero-coupon duration equals maturity, floater at par on reset, hedge neutralizes DV01, bootstrap reprices par bonds, tree reprices the zero curve, callable ≤ straight, immunized surplus ≥ 0 under parallel shifts, key-rate durations sum to modified duration).
 
@@ -204,3 +240,33 @@ Repository reconstruction in progress. The Python implementation above is a reco
 - Hedge effectiveness backtesting over historical curve moves
 - Volatility-surface calibration (cap/swaption vols) for the callable tree
 - Cash-flow dedication and key-rate immunization as alternatives to duration matching
+
+## References
+
+- Black, F., Derman, E. and Toy, W. (1990). A one-factor model of
+  interest rates and its application to Treasury bond options.
+  *Financial Analysts Journal* 46(1), 33–39.
+- Ho, T. S. Y. (1992). Key rate durations: measures of interest rate
+  risks. *Journal of Fixed Income* 2(2), 29–44.
+- Redington, F. M. (1952). Review of the principles of life-office
+  valuations. *Journal of the Institute of Actuaries* 78, 286–340.
+- Fabozzi, F. J. *Bond Markets, Analysis, and Strategies*. Pearson.
+- Board of Governors of the Federal Reserve System. H.15 Selected
+  Interest Rates: Market Yield on U.S. Treasury Securities at Constant
+  Maturity (series DGS3MO–DGS30), retrieved from FRED, Federal Reserve
+  Bank of St. Louis. https://fred.stlouisfed.org
+
+## Citation
+
+If you use this work, please cite it as below (see also
+[`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@software{khubaib_fixed_income_risk_hedging_2026,
+  author  = {Khubaib, Ahmed},
+  title   = {Fixed-Income Risk and Hedging},
+  year    = {2026},
+  version = {0.1.0},
+  url     = {https://github.com/ahmedkhubaib47/fixed-income-risk-hedging}
+}
+```

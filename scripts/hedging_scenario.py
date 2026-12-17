@@ -1,4 +1,4 @@
-"""Valuation and hedging scenario for a stylised bond portfolio.
+"""Valuation and hedging scenario for a stylized bond portfolio.
 
 Values five instrument types on a common curve, reprices a three-bond
 portfolio under parallel shocks (exact vs duration/convexity
@@ -40,7 +40,7 @@ from fixed_income import (  # noqa: E402
 
 RESULTS_DIR = os.path.join(os.path.dirname(__file__), "..", "results")
 
-# Stylised upward-sloping curve used throughout the scenario. These are
+# Stylized upward-sloping curve used throughout the scenario. These are
 # illustrative levels, not a snapshot of any particular trading day.
 CURVE = InterpolatedCurve(
     tenors=[0.25, 1, 2, 5, 10, 30],

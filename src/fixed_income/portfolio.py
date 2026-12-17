@@ -92,7 +92,7 @@ class Portfolio:
 def hedge_quantity(
     portfolio: Portfolio, hedge_bond: Bond, curve: YieldCurve
 ) -> float:
-    """Units of ``hedge_bond`` that neutralise the portfolio DV01.
+    """Units of ``hedge_bond`` that neutralize the portfolio DV01.
 
     A positive result means buying that many units; for a typical long
     portfolio hedged with a normal bond the result is negative (a short
@@ -107,7 +107,7 @@ def hedge_quantity(
 def hedged_portfolio(
     portfolio: Portfolio, hedge_bond: Bond, curve: YieldCurve
 ) -> Portfolio:
-    """Return a new portfolio with a DV01-neutralising hedge position."""
+    """Return a new portfolio with a DV01-neutralizing hedge position."""
     qty = hedge_quantity(portfolio, hedge_bond, curve)
     return Portfolio(portfolio.positions + [Position(hedge_bond, qty)])
 

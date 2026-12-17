@@ -101,7 +101,7 @@ def key_rate_hedge_quantities(
     nodes=DEFAULT_KEY_RATE_NODES,
     dv01_weight: float = 3.0,
 ) -> np.ndarray:
-    """Hedge quantities minimising key-rate DV01 mismatch (least squares).
+    """Hedge quantities minimizing key-rate DV01 mismatch (least squares).
 
     Solves ``min_q || K_portfolio + K_hedges q ||^2`` where ``K`` are
     key-rate DV01 vectors at ``nodes``, augmented with a heavily
@@ -135,7 +135,7 @@ def hedge_residuals_under_twists(
 ) -> dict:
     """Compare unhedged, DV01-hedged and key-rate-hedged P&L by scenario.
 
-    The DV01 hedge shorts a single benchmark to neutralise parallel
+    The DV01 hedge shorts a single benchmark to neutralize parallel
     DV01; the key-rate hedge spreads across ``key_rate_hedge_bonds``
     to match the portfolio's key-rate DV01 profile in least squares.
     Both are sized once on the base curve and then repriced exactly

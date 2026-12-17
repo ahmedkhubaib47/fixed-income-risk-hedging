@@ -27,7 +27,7 @@ def main() -> None:
     print(json.dumps(snapshot.provenance(), indent=2))
     if snapshot.is_fallback:
         print(
-            "WARNING: FRED unreachable and no cache existed; the labelled "
+            "WARNING: FRED unreachable and no cache existed; the labeled "
             "fallback snapshot is in use and nothing was cached."
         )
 

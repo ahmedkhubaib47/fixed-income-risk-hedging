@@ -455,7 +455,8 @@ def write_summary_md(summary: dict, snapshot) -> None:
         f"- Source: {prov['source']}",
         f"- Observation date: {prov['observation_date']}",
         f"- Retrieval date: {prov['retrieval_date']}",
-        f"- Fallback (assumed, not market data): {prov['is_fallback']}",
+        f"- Fallback yields used (assumed, not market data): "
+        f"{'yes' if prov['is_fallback'] else 'no'}",
         "- Par yields (%): "
         + ", ".join(
             f"{t}y {y:.2f}"
@@ -465,10 +466,10 @@ def write_summary_md(summary: dict, snapshot) -> None:
             )
         ),
         "",
-        "## Instruments: real curve vs stylised curve (per 100 face)",
+        "## Instruments: real curve vs stylized curve (per 100 face)",
         "",
         "| Instrument | Real price | Real mod. dur. | Real convexity | "
-        "Stylised price | Stylised mod. dur. |",
+        "Stylized price | Stylized mod. dur. |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for row in summary["instruments_real_vs_stylised"]:
@@ -482,9 +483,9 @@ def write_summary_md(summary: dict, snapshot) -> None:
     diag = immun["diagnostics"]
     lines += [
         "",
-        "## Immunization (10m at 8y; 3y + 15y barbell)",
+        "## Immunization (10,000,000 liability at 8 years; 3-year + 15-year barbell)",
         "",
-        f"- Quantities (1m-face units): "
+        f"- Quantities (units of 1,000,000 face): "
         + ", ".join(f"{q:.4f}" for q in diag["quantities"]),
         f"- PV assets = PV liability = {diag['asset_value']:,.0f}; "
         f"modified duration {diag['asset_modified_duration']:.3f} both sides",
@@ -498,11 +499,11 @@ def write_summary_md(summary: dict, snapshot) -> None:
         ),
         "- Surplus under twists: "
         + ", ".join(
-            f"{r['scenario']} {r['surplus']:,.0f}"
+            f"{r['scenario'].replace('_', ' ')} {r['surplus']:,.0f}"
             for r in immun["surplus"]["twist_scenarios"]
         ),
         "",
-        "## Callable bond (5.5% 10y, callable at par from year 5, sigma 12%)",
+        "## Callable bond (5.5% 10-year, callable at par from year 5, volatility 12%)",
         "",
     ]
     call = summary["callable_bond"]
@@ -517,7 +518,7 @@ def write_summary_md(summary: dict, snapshot) -> None:
         "(negative convexity from the call)",
         "- Option value by vol: "
         + ", ".join(
-            f"sigma {v['sigma']:.0%} -> {v['option_value']:.3f}"
+            f"volatility {v['sigma']:.0%} -> {v['option_value']:.3f}"
             for v in call["vol_sensitivity"]
         ),
         "",
@@ -528,12 +529,13 @@ def write_summary_md(summary: dict, snapshot) -> None:
     ]
     for row in summary["hedge_comparison"]["scenario_pnl"]:
         lines.append(
-            f"| {row['scenario']} | {row['unhedged_pnl']:,.0f} | "
+            f"| {row['scenario'].replace('_', ' ')} | {row['unhedged_pnl']:,.0f} | "
             f"{row['dv01_hedged_pnl']:,.0f} | {row['key_rate_hedged_pnl']:,.0f} |"
         )
     lines.append("")
     with open(os.path.join(RESULTS_DIR, "summary.md"), "w") as fh:
-        fh.write("\n".join(lines))
+        # Normalize negative zero (e.g. a floater duration of -0.00).
+        fh.write("\n".join(lines).replace("-0.00", "0.00"))
 
 
 if __name__ == "__main__":

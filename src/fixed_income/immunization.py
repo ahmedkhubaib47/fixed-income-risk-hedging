@@ -76,7 +76,7 @@ def immunizing_portfolio(
     exactly; with more, the minimum-norm least-squares solution is
     used and the (near-zero) matching residuals are reported.  The
     returned diagnostics include asset vs liability convexity, the
-    Redington cushion that governs surplus behaviour under parallel
+    Redington cushion that governs surplus behavior under parallel
     shifts.
     """
     if len(asset_bonds) < 2:

@@ -15,7 +15,7 @@ Provenance discipline
   market snapshot.
 * If the download fails and no cache exists, :func:`load_treasury_yields`
   returns :data:`FALLBACK_SNAPSHOT`, a small set of round, illustrative
-  yields that is explicitly labelled as a fallback.  It carries **no**
+  yields that is explicitly labeled as a fallback.  It carries **no**
   observation date, because it is not a market observation; downstream
   code must surface the ``is_fallback`` flag wherever the yields are
   reported so fallback numbers are never presented as real data.
@@ -59,7 +59,7 @@ class TreasuryYieldSnapshot:
 
     ``yields_pct`` maps tenor (years) to par yield in percent
     (e.g. ``10.0 -> 4.86``).  ``observation_date`` is ``None`` only for
-    the labelled fallback snapshot.
+    the labeled fallback snapshot.
     """
 
     yields_pct: dict[float, float]
@@ -297,7 +297,7 @@ def load_treasury_yields(
     """Return Treasury yields, preferring cache, then FRED, then fallback.
 
     Order: (1) existing cache, unless ``refresh``; (2) live FRED
-    download, which is then cached; (3) the labelled fallback snapshot.
+    download, which is then cached; (3) the labeled fallback snapshot.
     Network failures therefore degrade to clearly-flagged assumed
     inputs instead of silently stale or invented "real" data.
     """

@@ -14,6 +14,6 @@ python scripts/fetch_fred_curve.py
 ```
 
 If FRED is unreachable and no cache exists, the code falls back to a
-small set of round, illustrative yields that is explicitly labelled as
+small set of round, illustrative yields that is explicitly labeled as
 a fallback (no observation date) wherever it is reported; fallback
 yields are never written to this cache.

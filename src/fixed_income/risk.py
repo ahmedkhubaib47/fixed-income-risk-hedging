@@ -3,7 +3,7 @@
 Modified duration summarises exposure to a *parallel* curve shift.
 Key-rate durations decompose that exposure by curve segment: the shift
 applied for node ``k`` is a tent (triangular) function peaked at the
-node tenor, decaying linearly to zero at the neighbouring nodes, and
+node tenor, decaying linearly to zero at the neighboring nodes, and
 held flat beyond the first/last node.  The tent functions form a
 partition of unity -- at every tenor they sum to exactly one -- so the
 key-rate durations sum (up to repricing nonlinearity) to the modified

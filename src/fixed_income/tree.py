@@ -170,7 +170,7 @@ class CallableBond:
     curve.  The straight (non-callable) value, the embedded option
     value and effective duration/convexity (from recalibrating the tree
     to parallel-shifted curves) are all reported, because the
-    economically interesting behaviour -- price compression and
+    economically interesting behavior -- price compression and
     negative convexity as yields fall toward the call -- only appears
     when the option is repriced, not from cash-flow formulas.
     """
